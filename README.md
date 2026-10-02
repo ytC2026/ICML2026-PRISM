@@ -78,5 +78,4 @@ ICML2026-PRISM/
 │   └── msad_descriptions.json
 │
 ├── picture/
-├── README.md
-└── LICENSE
+└── README.md
