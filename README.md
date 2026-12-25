@@ -1,6 +1,6 @@
 # PRISM: Training-Free Video Anomaly Detection via Intrinsic Statistical Modeling
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![License: MIT-NC](https://img.shields.io/badge/License-MIT--NC-red.svg)
 [![Conference](https://img.shields.io/badge/ICML-2026-blue.svg)](https://icml.cc/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-orange.svg)](https://pytorch.org/)
 
